@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="WEATHERAPP.css">
+</head>
+<body>
+<div class="weather-container">
+  <h2>🌤️ Weather App</h2>
+  <input type="text" id="city-input" placeholder="Enter city, state, country">
+  <br>
+  <button id="search-btn">Search</button>
+  <button id="geo-btn">Use My Location</button>
+  <p id="error-message"></p>
+  <div id="weather-result"></div>
+</div>
+
+
+    <div id="weather-info" class="weather-card hidden">
+      <h2 id="city-name"></h2>
+      <img id="weather-icon" alt="Weather Icon">
+      <p id="temperature"></p>
+      <p id="description"></p>
+    </div>
+
+    <p id="error-message" class="error"></p>
+  </div>
+
+  <script src="WEATHERAPP.js"></script>
+</body>
+</html>
